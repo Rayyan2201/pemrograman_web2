@@ -22,7 +22,7 @@ class Mahasiswa
 }
 
 $mahasiswa = new Mahasiswa(
-    "Firman",
+    "Rayyan",
     "202400000",
     "Teknik Informatika"
 );
